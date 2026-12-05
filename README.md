@@ -17,7 +17,7 @@ No App Store, no server, no build step: everything is stored on the phone (Index
     python3 -m http.server 8080      # or: npx serve .
 Open http://localhost:8080. Add `?seed=1` to load demo data into an empty app.
 
-## Put it on her iPhone
+## Put it on iPhone
 iOS needs HTTPS for Home Screen apps, so host this folder on any free static host. Only the code is uploaded; her data never leaves the phone.
 - **GitHub Pages**: push this folder to a repo, then Settings → Pages → deploy from the `main` branch root.
 - **Cloudflare Pages / Netlify**: drag and drop this folder.
